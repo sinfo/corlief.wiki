@@ -16,7 +16,7 @@ Create an application that allows companies to book stands on SINFO's venue, as 
 
 ## Structure
 
-The application will be divided in 2 parts: and administration page (accessible by any SINFO's member), and a company page (unique to each company).
+The application will be divided in 2 parts: an administration page (accessible by any SINFO's member), and a company page (unique to each company).
 
 ## Database
 
@@ -28,7 +28,6 @@ links
     edition: string,
     created: date,
     token: string,
-    valid: boolean,
     participationDays: number,
     activities: [{
         kind: string,
@@ -104,3 +103,12 @@ data
     }
 }
 ```
+
+## Endpoints
+
+| Method | Endpoint | Notes |
+| ------------- |:-------------:| -----:|
+| GET | /link | with query |
+| PUT | /link/company/{company}/edition/{edition} | |
+| POST | /link | with payload of type link |
+| DELETE | /link/company/{company}/edition/{edition} | 
