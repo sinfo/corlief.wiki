@@ -69,7 +69,7 @@ reservations
         reservationdate: date
     }],
     feedback: {
-        status: string ("confirmed", "refused"),
+        status: string, // ("confirmed", "refused")
         member: string
     }    
 }
