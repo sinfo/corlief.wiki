@@ -67,7 +67,11 @@ reservations
         day: number,
         standId: number,
         reservationdate: date
-    }]
+    }],
+    feedback: {
+        status: string ("confirmed", "refused"),
+        member: string
+    }    
 }
 ```
 
