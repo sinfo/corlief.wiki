@@ -24,16 +24,16 @@ links
 
 ```javascript
 {
-    companyId: string,
-    edition: string,
-    created: date,
-    token: string,
-    participationDays: number,
+    companyId: String,
+    edition: String,
+    created: Date,
+    token: String,
+    participationDays: Number,
     activities: [{
-        kind: string,
-        date: date
+        kind: String,
+        date: Date
     }],
-    advertisementKind: string
+    advertisementKind: String
 }
 ```
 
@@ -41,17 +41,17 @@ venues
 
 ```javascript
 {
-    edition: string,
-    image: string,
+    edition: String,
+    image: String,
     stands: [{
-        id: number,
+        id: Number,
         pos1: {
-            x: number,
-            y: number
+            x: Number,
+            y: Number
         },
         pos2: {
-            x: number,
-            y: number
+            x: Number,
+            y: Number
         }
     }]
 }
@@ -61,17 +61,17 @@ reservations
 
 ```javascript
 {
-    id: number, // auto incremented
-    companyId: string,
-    edition: string,
+    id: Number, // auto incremented
+    companyId: String,
+    edition: String,
     stands: [{
-        day: number,
-        standId: number,
-        reservationdate: date
+        day: Number,
+        standId: Number,
+        reservationdate: Date
     }],
     feedback: {
-        status: string, // ("confirmed", "refused")
-        member: string
+        status: String, // ("confirmed", "refused")
+        member: String
     }    
 }
 ```
@@ -80,31 +80,31 @@ data
 
 ```javascript
 {
-    companyId: string
-    edition: string,
-    logo: string,
+    companyId: String
+    edition: String,
+    logo: String,
     activities: [{
-        kind: string,
+        kind: String,
         date: {
-            opt1: date,
-            opt2: date
+            opt1: Date,
+            opt2: Date
         },
-        title: string,
-        description: string,
+        title: String,
+        description: String,
         speakers: [{
-            name: string,
-            position: string
+            name: String,
+            position: String
         }]
     }],
     invoice: {
-        name: string,
-        address: string,
-        taxId: string,
-        price: number,
-        notes: string,
-        invoiceId: string,
-        emissionDate: date,
-        file: string
+        name: String,
+        address: String,
+        taxId: String,
+        price: Number,
+        notes: String,
+        invoiceId: String,
+        emissionDate: Date,
+        file: String
     }
 }
 ```
