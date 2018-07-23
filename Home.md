@@ -61,6 +61,7 @@ reservations
 
 ```javascript
 {
+    id: number, // auto incremented
     companyId: string,
     edition: string,
     stands: [{
@@ -107,12 +108,3 @@ data
     }
 }
 ```
-
-## Endpoints
-
-| Method | Endpoint | Notes |
-| ------------- |:-------------:| -----:|
-| GET | /link | with query |
-| PUT | /link/company/{company}/edition/{edition} | |
-| POST | /link | with payload of type link |
-| DELETE | /link/company/{company}/edition/{edition} | 
