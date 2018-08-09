@@ -61,7 +61,7 @@ reservations
 
 ```javascript
 {
-    id: String, // "${companyId}_${number} auto incremented
+    id: String, // "${companyId}_${number}" auto incremented
     companyId: String,
     edition: String,
     date: Date,
