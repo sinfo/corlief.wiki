@@ -45,11 +45,11 @@ venues
     image: String,
     stands: [{
         id: Number,
-        pos1: {
+        topLeft: {
             x: Number,
             y: Number
         },
-        pos2: {
+        bottomRight: {
             x: Number,
             y: Number
         }
@@ -64,10 +64,10 @@ reservations
     id: Number, // auto incremented
     companyId: String,
     edition: String,
+    date: Date,
     stands: [{
         day: Number,
-        standId: Number,
-        reservationdate: Date
+        standId: Number
     }],
     feedback: {
         status: String, // ("confirmed", "refused")
