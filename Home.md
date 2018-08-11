@@ -64,7 +64,7 @@ reservations
     id: String, // "${companyId}_${number}" auto incremented
     companyId: String,
     edition: String,
-    date: Date,
+    issued: Date,
     stands: [{
         day: Number,
         standId: Number
