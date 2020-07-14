@@ -33,7 +33,9 @@ links
         kind: String,
         date: Date
     }],
-    advertisementKind: String
+    advertisementKind: String,
+    workshop: Boolean,
+    presentation: Boolean
 }
 ```
 
@@ -53,6 +55,18 @@ venues
             x: Number,
             y: Number
         }
+    }],
+    workshops: [{
+        id: Number,
+        day: Number,
+        start: Date,
+        end: Date
+    }],
+    presentations: [{
+        id: Number,
+        day: Number,
+        start: Date,
+        end: Date
     }]
 }
 ```
@@ -69,6 +83,8 @@ reservations
         day: Number,
         standId: Number
     }],
+    workshop: Number,
+    presentation: Number
     feedback: {
         status: String, // ("confirmed", "refused")
         member: String
